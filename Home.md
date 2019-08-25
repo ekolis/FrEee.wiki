@@ -31,7 +31,7 @@ The wiki itself is actually a mercurial repository, which means you can clone it
 Go ahead and try:
 
 ```
-$ hg clone https://bitbucket.org/ekolis/freee/wiki
+$ hg clone https://github.com/ekolis/FrEee.wiki.git
 ```
 
 Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
