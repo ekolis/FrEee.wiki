@@ -1,0 +1,3 @@
+Space Empires V is a [4X](4X) game created by Aaron Hall of [Malfador Machinations](www.malfador.com) and published by [Strategy First](www.strategyfirst.com). It was released in 2006, and introduced 3D graphics to the Space Empires series. It also introduced many more modding features, [some of which](Modding) we have incorporated into FrEee. However, the game was not coded to as high a quality standard as [Space Empires IV](SpaceEmpiresIV), and the [stock](Stock) mod was highly unbalanced, leading to a less than stellar reception by fans.
+
+More information about Space Empires V can be found at the [spaceempires.net wiki](http://wiki.spaceempires.net/index.php/Space_Empires_V).

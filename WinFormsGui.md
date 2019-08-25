@@ -1,0 +1,1 @@
+The WinForms GUI is the "legacy" GUI for FrEee. Eventually we plan to replace it with a [Windows 10 app](Win10Gui).

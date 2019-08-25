@@ -1,0 +1,6 @@
+Here's a tutorial on the basics of FrEee scripting.
+
+* [[ScriptingTutorial1|Part 1]] - Dummy AI
+* [[ScriptingTutorial2|Part 2]] - ???
+
+It's also helpful to know that you can create a "global script", located at Scripts/Global.py under your mod folder, which will automatically be referenced in all your scripts (including formulas), so you can define functions to use in your other scripts all in one place. The global script namespace will automatically be imported (from Global import *;), so you don't need to do so manually.

@@ -1,0 +1,5 @@
+The stock FrEee data files are based on the stock [SE4](SpaceEmpiresIV) data files. A few of the [Facilities.txt](Facilities.txt) entries have been converted to use formulas, for modders to use as a reference, but they will behave the same in-game as the SE4 versions.
+
+There are also two additional files, [AbilityRules.txt](AbilityRules.txt), which specifies rules for how the various [abilities](Abilities) in the game should behave when stacking, as well as default descriptions for the abilities, and [DamageTypes.txt](DamageTypes.txt) which specifies the various damage types used by [weapons](Weapons).
+
+Unlike in SE4, the stock data files will be used as a fallback if your mod is missing any data files, so you do not need to copy AbilityRules.txt or DamageTypes.txt to your mod folder unless you want to override the stock ability rules or damage types.

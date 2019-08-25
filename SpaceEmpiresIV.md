@@ -1,0 +1,3 @@
+Space Empires IV is a [4X](4X) game created by Aaron Hall of [Malfador Machinations](http://www.malfador.com) and published first by [Shrapnel Games](http://www.shrapnelgames.com) and then by [Strategy First](http://www.strategyfirst.com). It was released in November 2000 and is considered by many to be the high point of the Space Empires series, which is why it is the game we decided to remake, and not [Space Empires V](SpaceEmpiresV).
+
+More information about Space Empires IV can be found at the [spaceempires.net wiki](http://wiki.spaceempires.net/index.php/Space_Empires_IV).
