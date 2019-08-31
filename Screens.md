@@ -5,7 +5,7 @@ This page details the various screens present in the game.
 * Battle Results
 * Cargo Transfer
 * Combat Simulator
-* [Construction Queue](ConstructionQueue)
+* [Construction Queue](ConstructionQueueScreen)
 * Construction Queue List
 * Culture Comparison
 * Debug
@@ -21,18 +21,18 @@ This page details the various screens present in the game.
 * Hull Picker
 * Log
 * Main Game
-* [Main Menu](MainMenu)
+* [Main Menu](MainMenuScreen)
 * Mod Errors
 * Mod Picker
 * Mount Picker
 * Options
 * Planet List
 * Recycle
-* [Research](Research)
+* [Research](ResearchScreen)
 * Scores
 * Search Box Results
 * Ship List
 * Space Object Picker
 * Status
 * Tech Tree
-* [Vehicle Design](VehicleDesign)
+* [Vehicle Design](VehicleDesignScreen)
