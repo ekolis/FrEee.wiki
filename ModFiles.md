@@ -6,7 +6,7 @@ This is a reference guide to the various mod data files available in FrEee. Feel
 * [Cultures.txt](Cultures.txt) - Defines [cultures](Cultures) that empires can choose in game setup.
 * [DamageTypes.txt](DamageTypes.txt) - Defines [damage types](DamageTypes) which can be used by weapons (as defined in [Components.txt](Components.txt)). Not present in SE4; damage type were hardcoded.
 * [DefaultColonyTypes.txt](DefaultColonyTypes.txt) - Specifies the roles that empires can assign to their colonies. (Not yet implemented)
-* [DefaultDesignTypes.txt](DefaultColonyTypes.txt) - Specifies the roles that empires can assign to their [vehicle designs](VehicleDesign).
+* [DefaultDesignTypes.txt](DefaultDesignTypes.txt) - Specifies the roles that empires can assign to their [vehicle designs](VehicleDesign).
 * [DefaultStrategies.txt](DefaultStrategies.txt) - Used in SE4 to define combat strategies. This file will probably be ignored by FrEee in favor of [scriptable](Scripting) combat strategies.
 * Demeanors.txt - Used in SE4 to specify the "demeanors" that empires could choose from in game setup, as a form of flavor text. Not used by FrEee.
 * [EmperorNames.txt](EmperorNames.txt) - Specifies a list of leader names for empires to choose from, for [minor empires](MinorEmpires) or if the player doesn't want to come up with one himself. (Not yet implemented)
