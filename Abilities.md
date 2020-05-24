@@ -391,19 +391,19 @@ Vehicles scrapped in this system will reclaim [%Amount1%]% of their resource cos
 ***Resource Reclamation - Empire***
 Vehicles scrapped anywhere in the empire will reclaim [%Amount1%]% of their resource cost.
 
-*Close Warp Point*
+*Close Warp Point* (needs testing)
 Can close a warp point.
 
-*Destroy Star*
+*Destroy Star* (needs testing)
 Can destroy a star. This will destroy all ships in the system and turn planets into asteroids.
 
-*Create Star*
+*Create Star* (needs testing)
 Can create a star in a system that does not already have any stars, nebulae, or black holes.
     
-*Destroy Storm*
+*Destroy Storm* (needs testing)
 Can destroy a storm.
     
-*Create Storm*
+*Create Storm* (needs testing)
 Can create a storm.
     
 *Self-Destruct*
