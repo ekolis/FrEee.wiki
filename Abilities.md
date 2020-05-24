@@ -304,13 +304,13 @@ The conditions of each colonized planet in this system are changed by [%Amount1%
 ***Planet Conditions Change - Empire***
 The conditions of each colonized planet throughout the empire are changed by [%Amount1%] every 10 turns.
 
-***Change Bad Event Chance - Sector***
+**Change Bad Event Chance - Sector**
 The chance of a bad random event occurring in this sector is changed by [%Amount1%].
 
-*Change Bad Event Chance - System*
+Change Bad Event Chance - System
 The chance of a bad random event occurring in this system is changed by [%Amount1%].
 
-***Change Bad Event Chance - Empire***
+**Change Bad Event Chance - Empire**
 The chance of a bad random event occurring is changed by [%Amount1%].
 
 ***Change Bad Intelligence Chance - Sector***
