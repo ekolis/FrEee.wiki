@@ -166,7 +166,7 @@ Generates [%Amount1%] movement points when used.
 Long Range Scanner
 Allows detailed scanning of alien ships at range [%Amount1%].
 
-*Open Warp Point Distance*
+*Open Warp Point Distance* (this is implemented I think but needs testing)
 Can open a warp point to a star system up to [%Amount1%] light-years away.
 
 *Create Planet Size*
