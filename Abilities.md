@@ -428,13 +428,13 @@ Component is damaged before other components on a vehicle.
 Launch/Recover Satellites
 Can launch [%Amount1%] satellites per combat round, and an unlimited number of fighters per turn.
 
-*Remote Resource Generation - Minerals*
+Remote Resource Generation - Minerals
 Remotely mines [%Amount1%] minerals each turn from uninhabited planets and asteroids in the sector (modified by planet/asteroid value).
 
-*Remote Resource Generation - Organics*
+Remote Resource Generation - Organics
 Remotely farms [%Amount1%] organics each turn from uninhabited planets and asteroids in the sector (modified by planet/asteroid value).
 
-*Remote Resource Generation - Radioactives*
+Remote Resource Generation - Radioactives
 Remotely refines [%Amount1%] radioactives each turn from uninhabited planets and asteroids in the sector (modified by planet/asteroid value).
 
 *Armor Regeneration*
