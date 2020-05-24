@@ -169,10 +169,10 @@ Allows detailed scanning of alien ships at range [%Amount1%].
 *Open Warp Point Distance* (this is implemented I think but needs testing)
 Can open a warp point to a star system up to [%Amount1%] light-years away.
 
-*Create Planet Size*
+*Create Planet Size* (this is implemented I think but needs testing)
 Can create a planet (up to size [%Amount1%]) out of an asteroid field.
 
-*Destroy Planet Size*
+*Destroy Planet Size* (this is implemented I think but needs testing)
 Can destroy a planet up to size [%Amount1%].
 
 *Boarding Attack*
