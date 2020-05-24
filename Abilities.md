@@ -351,10 +351,10 @@ All ships in the empire can be trained, giving them a [%Amount1%]% accuracy/evas
 ***Fleet Training - Empire***
 All fleets in the empire can be trained, giving them a [%Amount1%]% accuracy/evasion bonus per turn (max [%Amount2%]%).
 
-***Modify Reproduction - Planet***
+**Modify Reproduction - Planet**
 Population reproduction is changed by [%Amount1%] per turn on this planet.
 
-*Modify Reproduction - System*
+Modify Reproduction - System
 Population reproduction is changed by [%Amount1%] per turn in this system.
 
 ***Modify Reproduction - Empire***
