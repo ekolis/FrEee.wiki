@@ -452,16 +452,16 @@ Vehicles in this system will move randomly up to [%Amount1%] sectors per turn.
 *System - Destructive Center*
 Entering the sector of this system will inflict [%Amount1%] points of normal damage.
 
-*Destroy Nebulae*
+*Destroy Nebulae* (needs testing)
 Can dissipate a nebula.
 
-*Create Nebulae*
+*Create Nebulae* (needs testing)
 Can destroy a star, creating a nebula in its place. This will destroy all ships in the system and turn planets into asteroids.
 
-*Destroy Black Hole*
+*Destroy Black Hole* (needs testing)
 Can dissipate a black hole.
 
-*Create Black Hole*
+*Create Black Hole* (needs testing)
 Can destroy a star, creating a black hole in its place. This will destroy all ships and planets in the system.
 
 *Stop Planet Destroyer*
@@ -494,7 +494,7 @@ This planet contains ancient ruins. Unique technology [%Amount1%] will be learne
 *Combat Best Experience*
 Contains a network connection that gives this vehicle the same effective experience level as the most experienced ship in the sector that is also connected to the network.
 
-*Combat Movement*
+Combat Movement
 Vehicle gains [%Amount1%] additional speed in combat.
 
 **Supply Generation Per Turn**
