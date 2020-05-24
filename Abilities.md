@@ -406,7 +406,7 @@ Can destroy a storm.
 *Create Storm* (needs testing)
 Can create a storm.
     
-*Self-Destruct*
+*Self-Destruct* (needs testing)
 Vehicle can self-destruct at will, and will do so if it is taken over by boarders.
     
 Colonize Planet - Rock
