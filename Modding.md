@@ -24,7 +24,6 @@ The parameters are created like so:
 
 
 ```
-#!python
 Parameter Name      := level
 Parameter Maximum   := 3
 ```
@@ -32,7 +31,6 @@ Parameter Maximum   := 3
 You can name the parameters any valid Python variable name. You then can set fields equal to values that are an equals sign followed by a Python script:
 
 ```
-#!python
 Name                := ='Mineral Miner Facility ' + level.ToRomanNumeral()
 ...
 Cost Minerals       := =1000 + 500 * level
@@ -42,14 +40,12 @@ Cost Minerals       := =1000 + 500 * level
 Alternately, you can embed formulas into a string using string interpolation syntax:
 
 ```
-#!python
 Name                := Mineral Miner Facility {level.ToRomanNumeral()}
 ```
 
 * If you create a formula preceded by double equal signs or an embedded formula surrounded by double curly braces, it becomes a *dynamic formula*, which is not cached like a normal, static formula; instead it is evaluated freshly every time it is referenced. This is useful in, for instance, weapon damage formulas, which might need to take into account changing data such as weapons range:
 
 ```
-#!python
 Damage := ==40 + level * 10 - range * 5
 ```
 
