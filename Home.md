@@ -13,6 +13,7 @@ Welcome to the FrEee wiki! Feel free(e?) to add more information about the game!
 * [Scripting](Scripting) - Modding with code!
 * [Space Empires IV](SpaceEmpiresIV) - The game we're remaking!
 * [Building the Game](Building) - But I always wanted to be an alpha tester! Leaping from bug to bug!
+* [Solution Structure](SolutionStructure) - Current architecture of the code
 * [Features for Devs](FeaturesForDevs) - What you need to know to contribute code
 * [Release checklist](ReleaseChecklist) - What we need to do before each release
 * [Changelogs](Changelogs) - What's new with FrEee
