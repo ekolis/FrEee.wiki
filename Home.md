@@ -11,6 +11,7 @@ Welcome to the FrEee wiki! Feel free(e?) to add more information about the game!
 * [Screens](Screens) - The various screens with which you can interact with the game,
 * [Modding](Modding) - How to create mods for FrEee
 * [Scripting](Scripting) - Modding with code!
+* [Plugins](Plugins) - Modding with compiled code!
 * [Space Empires IV](SpaceEmpiresIV) - The game we're remaking!
 * [Building the Game](Building) - But I always wanted to be an alpha tester! Leaping from bug to bug!
 * [Solution Structure](SolutionStructure) - Current architecture of the code
