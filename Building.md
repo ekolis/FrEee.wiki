@@ -30,11 +30,9 @@ When I need to make changes to fix bugs or whatever, but you've already got the 
 
 2. Choose the FrEee solution from the recent list.
 
-3. Open Team Explorer (if you can't find it, press Ctrl-Q and type it in to search for it).
+3. Open Git Changes (if you can't find it, press Ctrl-Q and type it in to search for it).
 
-4. Click "sync" in Team Explorer.
-
-5. Click "pull" in Team Explorer.
+5. Click "pull" in Team Explorer (the solid down arrow at the top of the window)
 
 6. Once the code is done downloading, press F5 to build and run the game, or F6 to just build it without running it.
 
