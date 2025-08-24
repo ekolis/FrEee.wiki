@@ -4,9 +4,9 @@ For those brave enough to be alpha testers...
 
 ## Initial Installation ##
 
-1. Download and install Visual Studio 2019 Community (this will take a while; you might want to disable some of the options you won't be using, such as mobile development, to save time):
+1. Download and install Visual Studio 2022 Community (this will take a while; you might want to disable some of the options you won't be using, such as mobile development, to save time):
 
-    https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16
+    https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=17
 
 2. Open Visual Studio.
 
