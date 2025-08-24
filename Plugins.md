@@ -16,6 +16,8 @@ Compile your plugin project and place the DLL in the `Plugins` folder of FrEee.
 
 In the future, hopefully it will also be possible to load plugins from C# and Python scripts, not just compiled DLLs.
 
+If you're modifying one of the default plugins, be sure to build (F6) before running the game; for some reason the plugins aren't automatically built when running the game from Visual Studio (F5).
+
 # Configuring Mod Plugins
 
 To use a plugin in a mod, you'll need to create a `Plugins.json` file in the mod's data folder. You should copy the stock one to that location and edit it to make sure all plugins that you aren't adding are still loaded.
