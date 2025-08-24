@@ -34,6 +34,8 @@ When I need to make changes to fix bugs or whatever, but you've already got the 
 
 5. Click "pull" in Team Explorer (the solid down arrow at the top of the window)
 
-6. Once the code is done downloading, press F5 to build and run the game, or F6 to just build it without running it.
+6. Once the code is done downloading, press F6 to build the game.
+
+7. Once the game is done building, you can press F5 to run it, or run the executable that was generated in the FrEee\Free.UI.WinForms\bin\Debug\net90 folder.
 
 Let me know if you run into any problems!
