@@ -4,6 +4,7 @@ Welcome to the FrEee wiki! Feel free(e?) to add more information about the game!
 
 ## FrEee concepts
 
+* [Running the Game](Running) - How to get the game up and running on your PC
 * [Game Mechanics](Mechanics) - FrEee game mechanics and basic concepts
 * Included Mods
 	* [Stock](Stock) - The default mod for FrEee, based on the stock SE4 data files
